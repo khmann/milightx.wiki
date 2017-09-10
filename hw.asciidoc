@@ -1,0 +1,9 @@
+Mi.Light: The Bulbs, The Protocols
+
+v1. White Bright/Dim
+v2. White Bright/Dim, CCT
+v3. RGB
+v4. RGBW
+v5. New Track Lights, LS1 strip controller.
+v6. RGB-CCT
+v7. New Landscape Lights, 8 Zone remote
