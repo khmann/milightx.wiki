@@ -1,0 +1,6 @@
+Mi.Light The Radio Interface
+
+ISM 2.4GHz
+
+1Mbit, GFSK
+
